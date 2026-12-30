@@ -1,0 +1,157 @@
+{
+  "$schema": "./projects.schema.json",
+  "updatedAt": "2026-12-30",
+  "projects": [
+    {
+      "id": "machine-learning-lab",
+      "title": "Machine Learning Lab",
+      "subtitle": "Notebooks where I implement core ML algorithms, test ideas, and compare models.",
+      "category": "Machine Learning",
+      "year": "2026",
+      "order": 1,
+      "featured": true,
+      "published": true,
+      "image": null,
+      "imageAlt": null,
+      "summary": "A growing set of Python notebooks where I work through supervised and unsupervised learning from scratch, paying attention to the math behind each step before checking cross-validation results.",
+      "highlights": [
+        "Step-by-step notebooks connecting textbook math to working code",
+        "Clean preprocessing, scaling, and train/validation splits",
+        "Kept public on GitHub as a reference I keep adding to"
+      ],
+      "technologies": ["Python", "Jupyter Notebook", "NumPy", "Scikit-learn", "Pandas"],
+      "githubUrl": "https://github.com/sefianeouberka/Machine-Learning-Lab",
+      "liveUrl": null,
+      "repoName": "Machine-Learning-Lab"
+    },
+    {
+      "id": "tensortonic-solutions",
+      "title": "TensorTonic Solutions",
+      "subtitle": "Vectorized Python solutions to tensor math and machine learning exercises.",
+      "category": "Machine Learning",
+      "year": "2026",
+      "order": 2,
+      "featured": true,
+      "published": true,
+      "image": null,
+      "imageAlt": null,
+      "summary": "My solutions to TensorTonic's machine learning and numerical computing problems, written in plain NumPy instead of hiding behind high-level library calls.",
+      "highlights": [
+        "Focus on numerical stability and fast vectorized operations",
+        "Written from scratch so every matrix step stays clear",
+        "Good practice for understanding what deep learning frameworks do under the hood"
+      ],
+      "technologies": ["Python", "Linear Algebra", "NumPy", "Numerical Optimization"],
+      "githubUrl": "https://github.com/sefianeouberka/TensorTonic-Solutions",
+      "liveUrl": null,
+      "repoName": "TensorTonic-Solutions"
+    },
+    {
+      "id": "store-sales-time-series",
+      "title": "Store Sales Forecasting",
+      "subtitle": "Predicting retail demand using trends, seasonality, and past sales features.",
+      "category": "Time Series & Statistics",
+      "year": "2026",
+      "order": 3,
+      "featured": true,
+      "published": true,
+      "image": null,
+      "imageAlt": null,
+      "summary": "A forecasting project exploring how calendar patterns, holidays, and promotions affect store sales, using lag features and regression models evaluated over future windows.",
+      "highlights": [
+        "Separated trend, seasonality, and promotion spikes across the series",
+        "Built lag and rolling features carefully without leaking future data",
+        "Tested models on time-ordered splits instead of random shuffles"
+      ],
+      "technologies": ["Python", "Jupyter Notebook", "Time Series", "Pandas", "Statistical Modeling"],
+      "githubUrl": "https://github.com/sefianeouberka/Store-Sales---Time-Series-Forecasting",
+      "liveUrl": null,
+      "repoName": "Store-Sales---Time-Series-Forecasting"
+    },
+    {
+      "id": "house-prices-advanced-regression",
+      "title": "House Prices Regression",
+      "subtitle": "Regularized regression, cleaning messy features, and checking residuals.",
+      "category": "Time Series & Statistics",
+      "year": "2026",
+      "order": 4,
+      "featured": true,
+      "published": true,
+      "image": null,
+      "imageAlt": null,
+      "summary": "A full regression workflow on housing data: handling missing values, fixing skewed targets, testing Ridge/Lasso-style models, and tracking error with k-fold cross-validation.",
+      "highlights": [
+        "Used log transforms to steady skewed prices and residuals",
+        "Compared feature encodings and regularization under k-fold CV",
+        "Paid attention to residual plots, not just a single error score"
+      ],
+      "technologies": ["Python", "Jupyter Notebook", "Regression", "Feature Engineering", "Scikit-learn"],
+      "githubUrl": "https://github.com/sefianeouberka/House-Prices---Advanced-Regression-Techniques",
+      "liveUrl": null,
+      "repoName": "House-Prices---Advanced-Regression-Techniques"
+    },
+    {
+      "id": "mutual-information-feature-analysis",
+      "title": "Mutual Information Feature Selection",
+      "subtitle": "Scoring nonlinear feature relationships when plain correlation falls short.",
+      "category": "Time Series & Statistics",
+      "year": "2026",
+      "order": 5,
+      "featured": false,
+      "published": true,
+      "image": null,
+      "imageAlt": null,
+      "summary": "A short study on using mutual information to spot features that carry real signal for a target, even when the relationship isn't a straight line.",
+      "highlights": [
+        "Measured nonlinear dependencies that standard correlation misses",
+        "Used scores to decide which features to keep, combine, or drop"
+      ],
+      "technologies": ["Python", "Jupyter Notebook", "Information Theory", "Feature Selection"],
+      "githubUrl": "https://github.com/sefianeouberka/Mutual-Information-",
+      "liveUrl": null,
+      "repoName": "Mutual-Information-"
+    },
+    {
+      "id": "leetcode-algorithmic-solutions",
+      "title": "LeetCode Solutions",
+      "subtitle": "Regular practice in algorithms, data structures, and runtime trade-offs.",
+      "category": "Algorithms & Engineering",
+      "year": "2026",
+      "order": 6,
+      "featured": false,
+      "published": true,
+      "image": null,
+      "imageAlt": null,
+      "summary": "A running log of Python solutions covering dynamic programming, graphs, trees, and sliding windows, focused on writing clear code with good time and memory bounds.",
+      "highlights": [
+        "Consistent practice weighing speed against memory usage",
+        "Readable Python solutions pushed as I solve them"
+      ],
+      "technologies": ["Python", "Algorithms", "Data Structures", "Complexity Analysis"],
+      "githubUrl": "https://github.com/sefianeouberka/LeetCode-Solution",
+      "liveUrl": null,
+      "repoName": "LeetCode-Solution"
+    },
+    {
+      "id": "tp-java-engineering",
+      "title": "Java Coursework Projects",
+      "subtitle": "Object-oriented programming labs and core algorithm exercises in Java.",
+      "category": "Algorithms & Engineering",
+      "year": "2026",
+      "order": 7,
+      "featured": false,
+      "published": true,
+      "image": null,
+      "imageAlt": null,
+      "summary": "Practical Java assignments from my computer science engineering classes, covering object-oriented design, arrays, control flow, and basic desktop UI work.",
+      "highlights": [
+        "Clean class structure built during CS engineering coursework",
+        "Hands-on practice with core Java algorithms and Swing interfaces"
+      ],
+      "technologies": ["Java", "Object-Oriented Design", "Algorithms", "Swing"],
+      "githubUrl": "https://github.com/sefianeouberka/TP_Java_project",
+      "liveUrl": null,
+      "repoName": "TP_Java_project"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Portfolio Curated Projects Schema",
+  "description": "Edit public/data/projects.json to add, edit, remove, feature, reorder, or publish/unpublish curated portfolio projects. Push to main to deploy automatically on GitHub Pages.",
+  "type": "object",
+  "required": ["projects"],
+  "properties": {
+    "updatedAt": { "type": "string" },
+    "projects": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "subtitle",
+          "category",
+          "year",
+          "order",
+          "featured",
+          "published",
+          "summary",
+          "technologies"
+        ],
+        "properties": {
+          "id": { "type": "string", "description": "Unique URL-safe slug identifier" },
+          "title": { "type": "string" },
+          "subtitle": { "type": "string" },
+          "category": { "type": "string" },
+          "year": { "type": "string" },
+          "order": { "type": "integer", "description": "Ascending display priority (1 appears first)" },
+          "featured": { "type": "boolean", "description": "True renders the project in the prominent visual showcase" },
+          "published": { "type": "boolean", "description": "Set to false to draft/hide without deleting" },
+          "image": { "type": ["string", "null"], "description": "Relative path inside repository, e.g. ./assets/projects/my-cover.jpg" },
+          "imageAlt": { "type": ["string", "null"] },
+          "summary": { "type": "string" },
+          "highlights": { "type": "array", "items": { "type": "string" } },
+          "technologies": { "type": "array", "items": { "type": "string" } },
+          "githubUrl": { "type": ["string", "null"] },
+          "liveUrl": { "type": ["string", "null"] },
+          "repoName": { "type": ["string", "null"], "description": "Optional matching GitHub repository name to show live stars/forks" }
+        }
+      }
+    }
+  }
+}

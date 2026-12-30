@@ -1,0 +1,22 @@
+{
+  "entries": [
+    {
+      "id": "universiapolis-cs",
+      "period": "2026 – 2029",
+      "status": "Expected",
+      "degree": "Engineering Degree in Computer Science",
+      "institution": "École Polytechnique, Universiapolis – International University of Agadir",
+      "location": "Agadir, Morocco",
+      "focus": "Focusing on software engineering, algorithms, and applied artificial intelligence."
+    },
+    {
+      "id": "ibn-zohr-applied-math",
+      "period": "2022 – 2026",
+      "status": "Completed",
+      "degree": "Bachelor's Degree in Applied Mathematics",
+      "institution": "Faculty of Sciences, Ibn Zohr University",
+      "location": "Agadir, Morocco",
+      "focus": "Linear algebra, probability, statistics, numerical analysis, and mathematical modeling."
+    }
+  ]
+}

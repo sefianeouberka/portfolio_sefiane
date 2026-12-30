@@ -1,0 +1,401 @@
+@layer theme, base, bootstrap, components, utilities;
+@import "bootstrap/dist/css/bootstrap.min.css" layer(bootstrap);
+@import "tailwindcss";
+
+:root {
+  /* BusyBox-Inspired Warm Obsidian × Burnt-Ember Design System */
+  --bb-bg: #0b0503;
+  --bb-bg-deep: #070302;
+  --bb-surface: #130905;
+  --bb-surface-glass: rgba(24, 12, 8, 0.72);
+  --bb-surface-hover: rgba(38, 18, 12, 0.84);
+  --bb-line: rgba(244, 236, 230, 0.11);
+  --bb-line-subtle: rgba(244, 236, 230, 0.065);
+  --bb-line-strong: rgba(244, 236, 230, 0.28);
+
+  --bb-ink: #f4ece6;
+  --bb-ink-secondary: #c9b5aa;
+  --bb-ink-muted: #988176;
+  --bb-ink-heading-dim: #aa8f82;
+
+  --bb-ember: #ff5c35;
+  --bb-ember-hover: #ff7352;
+  --bb-ember-ink: #0b0503;
+  --bb-copper: #a83c17;
+  --bb-sienna: #6e240e;
+
+  --font-display: 'Bricolage Grotesque', system-ui, -apple-system, sans-serif;
+  --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --ease-editorial: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+    overflow-x: clip;
+    background-color: var(--bb-bg);
+  }
+
+  body {
+    font-family: var(--font-body);
+    background-color: var(--bb-bg);
+    color: var(--bb-ink);
+    font-size: 16px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: clip;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+    letter-spacing: -0.028em;
+  }
+
+  .font-mono-tabular {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--bb-ember);
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  .container {
+    max-width: 1240px;
+    padding-left: 1.25rem;
+    padding-right: 1.25rem;
+  }
+
+  @media (min-width: 992px) {
+    .container {
+      padding-left: 1.5rem;
+      padding-right: 1.5rem;
+    }
+  }
+
+  /* Atmospheric BusyBox Canvas Variants */
+  .bb-canvas-hero {
+    position: relative;
+    background-color: var(--bb-bg);
+    background-image:
+      radial-gradient(ellipse 75% 68% at 50% 88%, rgba(168, 52, 16, 0.56) 0%, rgba(92, 26, 8, 0.32) 45%, transparent 74%),
+      radial-gradient(ellipse 52% 48% at 88% 24%, rgba(132, 42, 12, 0.28) 0%, transparent 65%),
+      linear-gradient(180deg, #070302 0%, #0d0503 58%, #1d0904 100%);
+  }
+
+  .bb-canvas-ember {
+    position: relative;
+    background-color: var(--bb-bg);
+    background-image:
+      radial-gradient(ellipse 68% 60% at 14% 26%, rgba(154, 48, 14, 0.44) 0%, transparent 62%),
+      radial-gradient(ellipse 58% 54% at 88% 72%, rgba(118, 34, 10, 0.38) 0%, transparent 65%),
+      linear-gradient(180deg, #130603 0%, #0b0503 52%, #110603 100%);
+  }
+
+  .bb-canvas-dark {
+    position: relative;
+    background-color: #090402;
+    background-image:
+      radial-gradient(ellipse 60% 50% at 78% 18%, rgba(110, 32, 10, 0.24) 0%, transparent 64%),
+      radial-gradient(ellipse 55% 45% at 16% 84%, rgba(86, 24, 8, 0.22) 0%, transparent 62%);
+  }
+
+  .bb-canvas-finale {
+    position: relative;
+    background-color: #0e0503;
+    background-image:
+      radial-gradient(ellipse 85% 75% at 50% 100%, rgba(166, 52, 16, 0.56) 0%, rgba(102, 28, 8, 0.34) 46%, transparent 78%),
+      linear-gradient(180deg, #090402 0%, #1a0804 100%);
+  }
+
+  .bb-canvas-footer {
+    position: relative;
+    background-color: #0b0402;
+    background-image:
+      radial-gradient(ellipse 85% 90% at 50% 0%, rgba(166, 52, 16, 0.48) 0%, rgba(102, 28, 8, 0.24) 48%, transparent 80%),
+      linear-gradient(180deg, #1a0804 0%, #090402 72%, #070302 100%);
+  }
+
+  /* Architectural Vertical Blueprint Rails (subtle BusyBox framing) */
+  .bb-rails {
+    position: relative;
+  }
+
+  .bb-rails::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background-image: linear-gradient(
+      to right,
+      var(--bb-line-subtle) 1px,
+      transparent 1px
+    );
+    background-size: 33.3333% 100%;
+    opacity: 0.7;
+  }
+
+  /* Lightweight Static Film Grain Overlay */
+  .bb-grain::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.04;
+    background-image: radial-gradient(rgba(244, 236, 230, 0.85) 0.55px, transparent 0.55px);
+    background-size: 4px 4px;
+  }
+
+  /* Crisp L-Corner Reticle Container */
+  .bb-card {
+    position: relative;
+    background: linear-gradient(145deg, rgba(36, 17, 11, 0.58) 0%, rgba(14, 7, 4, 0.78) 100%);
+    border: 1px solid var(--bb-line);
+    backdrop-filter: blur(8px);
+    transition:
+      border-color 200ms var(--ease-editorial),
+      background-color 200ms var(--ease-editorial),
+      transform 200ms var(--ease-editorial);
+  }
+
+  .bb-card:hover {
+    border-color: rgba(244, 236, 230, 0.28);
+    background: linear-gradient(145deg, rgba(52, 24, 14, 0.68) 0%, rgba(18, 9, 5, 0.86) 100%);
+  }
+
+  /* Signature BusyBox About Smoked-Glass Shell */
+  .about-glass-shell {
+    position: relative;
+    background:
+      radial-gradient(ellipse 68% 58% at 24% -6%, rgba(186, 68, 24, 0.26), transparent 62%),
+      radial-gradient(ellipse 46% 42% at 96% 48%, rgba(255, 92, 53, 0.14), transparent 60%),
+      radial-gradient(ellipse 52% 45% at 20% 108%, rgba(92, 26, 8, 0.28), transparent 60%),
+      linear-gradient(155deg, rgba(28, 13, 8, 0.92) 0%, rgba(13, 6, 4, 0.95) 55%, rgba(18, 8, 5, 0.94) 100%);
+    border: 1px solid rgba(244, 236, 230, 0.14);
+    box-shadow:
+      inset 0 1px 0 rgba(244, 236, 230, 0.12),
+      0 28px 60px -30px rgba(0, 0, 0, 0.85);
+  }
+
+  .about-bento-tile {
+    background-color: rgba(244, 236, 230, 0.035);
+    border: 1px solid rgba(244, 236, 230, 0.09);
+    transition:
+      background-color 180ms var(--ease-editorial),
+      border-color 180ms var(--ease-editorial),
+      transform 180ms var(--ease-editorial);
+  }
+
+  .about-bento-tile:hover {
+    background-color: rgba(244, 236, 230, 0.065);
+    border-color: rgba(255, 92, 53, 0.36);
+    transform: translateY(-2px);
+  }
+
+  /* BusyBox Wireframe Tick Index: ──[01] */
+  .bb-index-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0;
+    font-family: var(--font-mono);
+    font-size: 11px;
+    line-height: 1;
+    color: var(--bb-ink);
+  }
+
+  .bb-index-badge::before {
+    content: '';
+    display: inline-block;
+    width: 14px;
+    height: 1px;
+    background-color: var(--bb-line-strong);
+  }
+
+  .bb-index-badge > span {
+    display: inline-block;
+    padding: 3px 6px;
+    border: 1px solid var(--bb-line-strong);
+    background-color: rgba(11, 5, 3, 0.55);
+  }
+
+  /* BusyBox Boxed Section Label */
+  .bb-section-tag {
+    display: inline-block;
+    font-family: var(--font-mono);
+    font-size: 11.5px;
+    letter-spacing: 0.02em;
+    color: var(--bb-ink-secondary);
+    border: 1px solid var(--bb-line-strong);
+    padding: 4px 10px;
+    background-color: rgba(14, 7, 4, 0.55);
+  }
+
+  /* BusyBox Signature Underlined Arrow Link */
+  .bb-underline-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+    padding-bottom: 6px;
+    border-bottom: 1px solid rgba(244, 236, 230, 0.58);
+    font-family: var(--font-body);
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--bb-ink);
+    text-decoration: none;
+    background: transparent;
+    border-top: 0;
+    border-left: 0;
+    border-right: 0;
+    cursor: pointer;
+    transition:
+      color 180ms var(--ease-editorial),
+      border-color 180ms var(--ease-editorial);
+  }
+
+  .bb-underline-cta:hover {
+    color: var(--bb-ember);
+    border-bottom-color: var(--bb-ember);
+  }
+
+  .bb-underline-cta svg {
+    transition: transform 180ms var(--ease-editorial);
+  }
+
+  .bb-underline-cta:hover svg {
+    transform: translate(2px, -2px);
+  }
+
+  /* Primary Ember Button */
+  .btn-ember {
+    background-color: var(--bb-ember);
+    color: var(--bb-ember-ink);
+    border: 1px solid var(--bb-ember);
+    font-weight: 600;
+    transition:
+      background-color 160ms var(--ease-editorial),
+      border-color 160ms var(--ease-editorial);
+  }
+
+  .btn-ember:hover {
+    background-color: var(--bb-ember-hover);
+    border-color: var(--bb-ember-hover);
+    color: var(--bb-ember-ink);
+  }
+
+  /* Portrait Container */
+  .portrait-frame-voxel {
+    position: relative;
+    background-color: rgba(11, 5, 3, 0.86);
+    border: 1px solid rgba(244, 236, 230, 0.14);
+  }
+
+  .project-cover-img {
+    transition: transform 360ms var(--ease-editorial);
+  }
+
+  .bb-card:hover .project-cover-img {
+    transform: scale(1.03);
+  }
+
+  /* Dark Ember Form Controls */
+  .form-control-ember {
+    background-color: rgba(12, 6, 4, 0.78);
+    border: 1px solid rgba(244, 236, 230, 0.16);
+    color: var(--bb-ink);
+    border-radius: 2px;
+    padding: 0.625rem 0.875rem;
+    font-size: 0.875rem;
+    transition:
+      border-color 160ms var(--ease-editorial),
+      box-shadow 160ms var(--ease-editorial);
+  }
+
+  .form-control-ember::placeholder {
+    color: #846f65;
+  }
+
+  .form-control-ember:focus {
+    border-color: var(--bb-ember);
+    box-shadow: 0 0 0 3px rgba(255, 92, 53, 0.16);
+    outline: none;
+    background-color: rgba(14, 7, 4, 0.94);
+    color: var(--bb-ink);
+  }
+
+  .form-control-ember-search {
+    padding-left: 2.35rem;
+  }
+
+  .checkbox-ember {
+    appearance: none;
+    -webkit-appearance: none;
+    width: 1rem;
+    height: 1rem;
+    border-radius: 2px;
+    border: 1px solid rgba(244, 236, 230, 0.34);
+    background-color: rgba(12, 6, 4, 0.85);
+    cursor: pointer;
+    position: relative;
+    transition:
+      background-color 140ms var(--ease-editorial),
+      border-color 140ms var(--ease-editorial);
+  }
+
+  .checkbox-ember:checked {
+    background-color: var(--bb-ember);
+    border-color: var(--bb-ember);
+  }
+
+  .checkbox-ember:checked::after {
+    content: '';
+    position: absolute;
+    left: 4px;
+    top: 1px;
+    width: 5px;
+    height: 9px;
+    border: solid #0b0503;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+  }
+}
+
+@keyframes skeletonPulse {
+  0%,
+  100% {
+    opacity: 0.42;
+  }
+  50% {
+    opacity: 0.8;
+  }
+}
+
+.skeleton-ember {
+  background-color: rgba(244, 236, 230, 0.08);
+  animation: skeletonPulse 1.6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

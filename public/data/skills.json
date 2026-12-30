@@ -1,0 +1,52 @@
+{
+  "domains": [
+    {
+      "index": "01",
+      "title": "Applied Mathematics",
+      "description": "The math behind machine learning, optimization, and working with data.",
+      "items": [
+        "Linear Algebra",
+        "Probability & Statistics",
+        "Multivariable Calculus",
+        "Numerical Methods & Optimization",
+        "Information Theory"
+      ]
+    },
+    {
+      "index": "02",
+      "title": "Machine Learning & AI",
+      "description": "Exploring data, shaping features, training models, and checking if they generalize.",
+      "items": [
+        "Regression & Regularization",
+        "Time Series Forecasting",
+        "Feature Engineering & Selection",
+        "Model Evaluation & Cross-Validation",
+        "Deep Learning Foundations"
+      ]
+    },
+    {
+      "index": "03",
+      "title": "Software & CS",
+      "description": "Writing clean code, solving algorithmic problems, and shipping web pages.",
+      "items": [
+        "Python",
+        "Java & OOP",
+        "Data Structures & Algorithms",
+        "HTML, CSS, JavaScript & Bootstrap 5",
+        "Git & GitHub Pages"
+      ]
+    },
+    {
+      "index": "04",
+      "title": "Tools I Use",
+      "description": "Open-source libraries and tools for experiments, APIs, and notebooks.",
+      "items": [
+        "NumPy & Pandas",
+        "Scikit-learn",
+        "Jupyter Notebooks",
+        "REST APIs & JSON",
+        "Markdown & Clear Notes"
+      ]
+    }
+  ]
+}
